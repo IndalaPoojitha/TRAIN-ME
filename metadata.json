@@ -1,0 +1,6 @@
+{
+  "name": "TRAIN ME",
+  "description": "Learn Smart. Practice Better. Achieve More. Competitive examination and academic preparation platform with reference books, previous question papers, repeated-question analysis, shortcuts, mentorship, short notes, and AI doubt clarification in English and Telugu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
